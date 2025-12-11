@@ -1,0 +1,76 @@
+/* style.css - simple styling */
+:root {
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --accent: #4a90e2;
+  --text: #333;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+h1 { margin-bottom: 10px; color: var(--accent); }
+h2 { margin: 10px 0; }
+
+.form-section, .list-section {
+  background: var(--card);
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+input, textarea {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+textarea { min-height: 70px; }
+
+.actions {
+  margin-top: 8px;
+}
+button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button[disabled] { opacity: 0.6; cursor: not-allowed; }
+button + button { margin-left: 8px; background: #777; }
+
+.book-card {
+  border: 1px solid #eee;
+  padding: 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.book-info { flex: 1; }
+.book-actions button { margin-left: 8px; padding: 6px 8px; background: #f04; }
+.status { margin-top: 10px; color: #666; font-size: 14px; }
